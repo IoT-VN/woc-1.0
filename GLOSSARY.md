@@ -37,12 +37,12 @@ Terms as used in the source sheets (Simplified Chinese text, Traditional Chinese
 | 荣耀 / 荣耀生成 | Glory / Glory generation | |
 | 痕迹 | Remnants | |
 | 紫炎 | purple flames (Chayula) | Black Monk ascendancy |
-| 双捷 / 闪电之捷 / 冰霜之捷 | both "Swift" buffs / Lightning "Swift" / Frost "Swift" (?) | Elemental buff skills on the main |
+| 双捷 / 闪电之捷 / 冰霜之捷 | both Heralds / **Herald of Thunder** / **Herald of Ice** | Confirmed in build 2 |
 | 狂怒球 / 暴击球 / 耐力球 | Frenzy / Power / Endurance Charge | |
 | 狼头 / 绑定狼头 | wolf helm → **Alpha's Howl** | |
 | 华服 | **Grand Regalia** (Morior Invictus) | |
 | 猎手 | Hunter (belt) (?) | |
-| 鸡爪 | "Chicken claw" — unidentified unique | Turns −lightning res into −all elemental res |
+| 鸡爪 | "Chicken claw" = **Sacred Flame** sceptre | Enemies in Presence get elemental res equal to their lowest (confirmed in build 2) |
 | 魔血 / 魔遗 | Mageblood / Legacy (?) | Mageblood mods (poe2db "Mages_Legacy") |
 | 自动喝药 | auto-flask (third-party tool) | |
 
@@ -131,3 +131,5 @@ Terms as used in the source sheets (Simplified Chinese text, Traditional Chinese
 | 永恒狂怒 | "Endless Fury" (?) |
 | 狂热者誓言 | Zealot's Oath |
 | 巨人之血 | Blood of the Giant (?) |
+
+More terms from the official versions: [build2/CHANGES.md](build2/CHANGES.md#glossary-additions--corrections).

@@ -11,6 +11,9 @@ debuffs are stacked onto the main character.
 
 ## Builds
 
+> **New:** [`build2/`](build2/README.md) — the official, tested 1.0 versions of all six builds. The files below are the pre-launch theorycraft.
+
+
 | File | Role | Class / Ascendancy (from screenshots) | What it gives the party |
 |---|---|---|---|
 | [`builds/01-main-ice-shot-spiral-volley.md`](builds/01-main-ice-shot-spiral-volley.md) | **Main DPS** | Huntress / Amazon | Ice Shot → Spiral Volley damage |

@@ -68,8 +68,8 @@ Source: `1.0冰射或螺旋射击云板.xlsx` · Class: **Huntress → Amazon** 
 | **Ice Shot / Spiral Volley** | **Defy II** ![](../assets/ice_C36.jpg) · **Ricochet II** (now 100% chance to chain from terrain, was 50%) ![](../assets/ice_E36.jpg) · **Elemental Armament II** · **Alignment II** ![](../assets/ice_I36.jpg) · **Rapid Attacks II (?)** (极速攻击2) · **Uul-Netol's Embrace** (Lineage) ![](../assets/ice_P36.jpg) — *you could instead take Armour Break from a support and use another charm, but the Wolf charm is the set-and-forget option.* |
 | **Phantom Archer** → Snipe | Ricochet II · Elemental Armament II · Prolonged Duration II · Cooldown Recovery II |
 | **Phantom Archer** → Ice Shot | Ricochet II · Elemental Armament II · Prolonged Duration III · Cooldown Recovery III |
-| **闪电之捷** Lightning "Swift" buff (?) | Elemental Armament II · Lightning Attunement · Increased Area II · **Armour Explosion** ![](../assets/ice_I39.jpg) · **Armour Demolisher I** ![](../assets/ice_L39.jpg) |
-| **冰霜之捷** Frost "Swift" buff (?) | Elemental Armament II · Cold Attunement · Increased Area II · Armour Explosion · Armour Demolisher I |
+| **闪电之捷** **Herald of Thunder** | Elemental Armament II · Lightning Attunement · Increased Area II · **Armour Explosion** ![](../assets/ice_I39.jpg) · **Armour Demolisher I** ![](../assets/ice_L39.jpg) |
+| **冰霜之捷** **Herald of Ice** | Elemental Armament II · Cold Attunement · Increased Area II · Armour Explosion · Armour Demolisher I |
 | **Snipe** | **Window of Opportunity II** ![](../assets/ice_C41.jpg) · **Elemental Armament II** ![](../assets/ice_E41.jpg) · **Concentrated Effect** ![](../assets/ice_G41.jpg) · **Elemental Focus** ![](../assets/ice_I41.jpg) · Rapid Attacks II (?) — *timing may need practice; can be replaced later.* |
 | **Charge Regulation** (level 19, 30 Spirit) ![](../assets/ice_A42.jpg) | "Nerfed this season, but still bring it." |
 
