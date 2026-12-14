@@ -12,6 +12,8 @@ debuffs are stacked onto the main character.
 ## Builds
 
 > **New:** [`build2/`](build2/README.md) — the official, tested 1.0 versions of all six builds. The files below are the pre-launch theorycraft.
+>
+> **Gear check:** [`testbuild2/`](testbuild2/README.md) — every build2 item verified against poe2db (official names, bases, mod ranges, 1.0 changes, corrections).
 
 
 | File | Role | Class / Ascendancy (from screenshots) | What it gives the party |
