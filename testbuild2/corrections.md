@@ -1,6 +1,6 @@
 # Corrections — build2 / build1 vs poe2db
 
-These were found while checking build2's gear against poe2db. The files in `../build2`, `../builds` and `../GLOSSARY.md` were **not** edited. This list is the errata.
+These were found while checking build2's gear against poe2db. All corrections below have been **applied** to `../build2`, `../builds` and `../GLOSSARY.md`. This list records what changed.
 
 ## Wrong item or name
 | Where | Was | poe2db says | Notes |

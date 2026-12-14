@@ -79,7 +79,7 @@ Terms as used in the source sheets (Simplified Chinese text, Traditional Chinese
 | 永恆之握戒指 (珍珠戒指) | Evergrasping Ring (Pearl Ring) |
 | 神聖烈焰 (神殿權杖) | Sacred Flame (Shrine Sceptre) |
 | 多里亞尼之型 (鱗片鎖甲) | Doryani's Prototype (Scale Mail) |
-| 賭神芬多 (金光戒指) | Andvarius (Gold Ring) |
+| 賭神芬多 (金光戒指) | Ventor's Gamble (Gold Ring) |
 | 紅刃旗幟 | Redblade Banner |
 | 紅焰導體 (隱者裝束) | Redflare Conduit (Anchorite Garb) |
 | 毒蛇之卵 (帝金護身符) | Serpent's Egg (Gold Amulet) |
@@ -88,8 +88,8 @@ Terms as used in the source sheets (Simplified Chinese text, Traditional Chinese
 | 靈魂之爪 (瓦爾裹手) | Spirit Talons (Vaal Wraps) |
 | 痛苦步伐 (捷足輕鞋) | Pain Pace (Daggerfoot Shoes) |
 | 巨光譜 | Grand Spectrum |
-| 信仰之錘 | "Hammer of Faith" (?) |
-| 卡迪罗的弃兵 | "Cadiro's Gambit" (?) |
+| 信仰之錘 | The Hammer of Faith (Giant Maul) |
+| 卡迪罗的弃兵 | Cadiro's Gambit (Primed Quiver) |
 
 ## Gems
 
@@ -124,7 +124,7 @@ Terms as used in the source sheets (Simplified Chinese text, Traditional Chinese
 | 崇敬聲望符文 | Rune of Renown |
 | 護佑湧現 | Emergent Protection |
 | 崇敬觸及符文 | Rune of Reach |
-| 總督軍領袖 | unconfirmed — notable: 40% ally damage in Presence, 40% Presence AoE |
+| 總督軍領袖 | Warlord Leader — notable: Allies in your Presence deal 40% increased Damage, 40% increased Presence AoE (anoint: Fear, Fear, Paranoia) |
 | 献出你的精华 | "Offer Your Essence" (?) — allies regenerate 2% of your max Life/s |
 | 生命脈輪 | "Life Chakra" (?) |
 | 锯齿边缘 | "Serrated Edges" (?) |

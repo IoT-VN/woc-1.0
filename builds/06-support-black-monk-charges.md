@@ -19,7 +19,7 @@ Source: `1.0黑僧云版.xlsx` · Class: **Monk → Acolyte of Chayula** (inferr
 | Gloves | After launch | ES/EV base + Evasion→Deflection + res + Dex/Int / **Remnants can be collected from further away** | Iron rune | Many sockets | — | Search yourself |
 | Boots | After launch | see template | Movement speed + Iron | Many sockets | 60% socketed-item-effect suffix if many sockets | Search yourself |
 | Belt | Crafted | Armour + Str + res | | | | Search yourself |
-| Amulet | **Serpent's Egg** — Gold Amulet ![](../assets/monk_B13.jpg) | Shown mods are optimal | Anoint 總督軍領袖 (?) | none | Catalyst: res / attributes | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/LgPXVVe5tn) |
+| Amulet | **Serpent's Egg** — Gold Amulet ![](../assets/monk_B13.jpg) | Shown mods are optimal | Anoint **Warlord Leader** (總督軍領袖) | none | Catalyst: res / attributes | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/LgPXVVe5tn) |
 | Ring | After launch | Evasion + three res + **Remnant effect** | none | — | Catalyst: defence | Search yourself |
 | Charms 1–3 | Nascent Hope / For Utopia / The Fall of the Axe | see template | | | | |
 | Jewel 1 | Sapphire | Presence area, Energy Shield | | | | Search yourself |
@@ -27,7 +27,7 @@ Source: `1.0黑僧云版.xlsx` · Class: **Monk → Acolyte of Chayula** (inferr
 
 ### Key item details
 
-- **Redflare Conduit:** (150–300)% increased Evasion and ES; *if you have not lost a Power Charge recently, gain 1 Power Charge every second*; lose all Power Charges and get Shocked at maximum Power Charges.
+- **Redflare Conduit:** (150–300)% increased Evasion and ES (pre-launch sheet; 1.0 on poe2db: (80—100)%, +3 max Power Charges, 20% chance to gain a Power Charge on Hit); *if you have not lost a Power Charge recently, gain 1 Power Charge every second*; lose all Power Charges and get Shocked at maximum Power Charges.
 - **Serpent's Egg:** when you gain a 能量球 charge (?), gain an additional one; +19% chaos res; +20 all attributes; corruption: 50% chance to gain an additional random charge when you gain Charges.
 - **Redblade Banner:** (10–15)% increased block, (60–100)% increased armour, +(20–30) Str, +(100–150) stun threshold.
 

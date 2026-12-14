@@ -15,11 +15,11 @@ Source: `1.0黑僧正式版.xlsx` · **Monk → Acolyte of Chayula** (purple-cry
 | Sceptre | Rare **Clasped Sceptre** ![](assets/monk_B6.jpg) | Base: one of four. Prefixes: ally damage, ally flat damage. Suffixes: Str/Int, Presence area, aura effect, **socketed-item effect** | Ally damage, ally MS | 3 sockets or ally damage | Socketed-item effect required; Vaal a 2-socket sceptre at launch. Author's: 103% ally damage, grants Heart of Ice (?) |
 | Focus | Rare **Leyline Focus** ![](assets/monk_B7.jpg) | ES + res | | Many | |
 | Helmet | **Alpha's Howl** ![](assets/monk_B8.jpg) | | **Rune of Reach** (15% increased Remnant effect) ![](../assets/monk_G8.jpg) | Many | |
-| Body | **Redflare Conduit** ![](../assets/monk_B9.jpg) | Must have *gain a Power Charge every second*; ideally % ES/EV | *"The one shown is best; at minimum it must gain a Power Charge every second."* | | Main charge source. [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/d80eGaWZsJ) |
+| Body | **Redflare Conduit** ![](../assets/monk_B9.jpg) | Must have *gain a Power Charge every second*; ideally % ES/EV | *"The one shown is best; at minimum it must gain a Power Charge every second."* | | Main charge source. Redflare Conduit (1.0, poe2db): (80—100)% increased Evasion and ES, +3 max Power Charges, *20% chance to gain a Power Charge on Hit*. The base listing has no per-second Power Charge line, so check that the copy you buy has it. [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/d80eGaWZsJ) |
 | Gloves | Rare **Elegant Wraps** ![](assets/monk_B10.jpg) | ES/EV + Deflection + res + Dex/Int / Remnants from further away | Iron | Many | |
 | Boots | Rare **Wanderer Shoes** ![](assets/monk_B11.jpg) | MS + ES/EV + Deflection + res | MS + Iron | Many | |
 | Belt | Rare **Heavy Belt** ![](assets/monk_B12.jpg) | Armour + Str + res + **life** | | | +338 armour, +120 life |
-| Amulet | **Serpent's Egg** ![](../assets/monk_B13.jpg) | Shown mods optimal | Anoint 總督軍領袖 (?) | none | Catalyst: res / attributes. [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/LgPXVVe5tn) |
+| Amulet | **Serpent's Egg** ![](../assets/monk_B13.jpg) | Shown mods optimal | Anoint **Warlord Leader** (總督軍領袖) | none | Catalyst: res / attributes. [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/LgPXVVe5tn) |
 | Ring | Rare **Prismatic Ring** ![](assets/monk_B14.jpg) | Evasion + three res + Remnant effect | none | | *"No Remnant-effect rings on the market now — use anything wearable."* |
 | Charms | as template | | | | |
 | Jewels | Sapphire / Heroic Tragedy | | | | *"I run no jewel; a Sapphire is fine."* |
@@ -35,7 +35,7 @@ Main reference. Early: skip movement speed.
 | Skill | Supports |
 |---|---|
 | **遁入裂痕** "Into the Breach" (?) — ascendancy Remnant skill ![](assets/monk_A27.jpg) | 和諧痕跡 II "Harmonious Remnants II" (?) ![](assets/monk_C27.jpg) · 豐沛痕跡 II "Abundant Remnants II" (?) ![](assets/monk_F27.jpg) · 痕跡迴響 "Remnant Echoes" (?) ![](assets/monk_I27.jpg) · 無私痕跡 "Selfless Remnants" (?) ![](assets/monk_L27.jpg) · 她的宣告 "Her Proclamation" (?) (Lineage, +30 Spirit) ![](assets/monk_O27.jpg) |
-| Wolf Pack (?) ![](assets/monk_A28.jpg) | Loyalty ![](assets/monk_C28.jpg) |
+| Werewolf Pack ![](assets/monk_A28.jpg) | Loyalty ![](assets/monk_C28.jpg) |
 | Ghost Dance ![](assets/monk_A29.jpg) | Cooldown Recovery II ![](assets/monk_C29.jpg) |
 | **Arctic Armour** ![](assets/monk_A30.jpg) | — |
 | Time of Need ![](assets/monk_A31.jpg) | Cooldown Recovery II |

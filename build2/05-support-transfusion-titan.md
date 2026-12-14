@@ -36,7 +36,7 @@ The tree is for **level 90**. After that take the **Gem enthusiast (?)** (宝石
 
 | Skill | Supports |
 |---|---|
-| Wolf Pack (?) ![](assets/transf_A26.jpg) | Loyalty ![](assets/transf_C26.jpg) |
+| Werewolf Pack ![](assets/transf_A26.jpg) | Loyalty ![](assets/transf_C26.jpg) |
 | Charge Regulation ![](assets/transf_A27.jpg) | Vitality I ![](assets/transf_C27.jpg) |
 | **Magma Barrier** (shield) ![](assets/transf_A28.jpg) | — |
 | Ghost Dance ![](assets/transf_A29.jpg) | — |

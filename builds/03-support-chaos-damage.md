@@ -21,7 +21,7 @@ Source: `1.0混沌增伤云版.xlsx` · Class: **Huntress → Ritualist** · Sha
 | Boots | Crafted | see template | Movement speed + Iron | Many sockets | 60% socketed-item-effect suffix if many sockets | Search yourself |
 | Belt | **Ingenuity** — Utility Belt ![](../assets/chaos_B12.jpg) | 29%/26% increased bonuses from left/right ring | — | none | Skip if survival is tight — only about **+15 chaos gain**, optional | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/nr0y9O39T0) |
 | Belt 2 | Crafted | Armour + Str + res | | | | Search yourself |
-| Amulet | **Fixation of Yix** — Stellar Amulet ![](../assets/chaos_B14.jpg) | **Prioritise crit chance + crit damage, as close to max as possible** | Anoint 總督軍領袖 (?) | none | Catalyst: speed | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/rPogEwvruQ) |
+| Amulet | **Fixation of Yix** — Stellar Amulet ![](../assets/chaos_B14.jpg) | **Prioritise crit chance + crit damage, as close to max as possible** | Anoint **Warlord Leader** (總督軍領袖) | none | Catalyst: speed | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/rPogEwvruQ) |
 | Rings (×3 identical) | **Evergrasping Ring** — Pearl Ring ![](../assets/chaos_B15.jpg) | Ally extra damage as high as possible, damage taken as low as possible | none | — | Catalyst: Chaos (Quality (Chaos Modifiers) +20%) | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/G6PXE728Ub) |
 | Charms 1–3 | Nascent Hope / For Utopia / The Fall of the Axe | see template | | | | |
 | Jewel 1 | Sapphire | Presence area, Energy Shield | | | | Search yourself |

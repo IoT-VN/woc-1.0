@@ -20,8 +20,8 @@ Source: `1.0负电正式版.xlsx` · **Huntress → Ritualist** · Shared: [00-s
 | Boots | Rare **Charmed Shoes** "Empyrean League" ![](assets/negchg_B11.jpg) | MS + ES/EV + Deflection + res | MS + Iron | Many | 35% MS, 20 regen |
 | Belt (early) | **Ingenuity** ![](../assets/chaos_B12.jpg) | To reach −200 lightning res; switch to crafted once at −200 | | none | Wear in party while res is above −200. [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/nr0y9O39T0) |
 | Belt 2 | Rare **Ornate Belt** "Damnation Bond" ![](assets/negchg_B13.jpg) | Armour + Str + res | | | +328 armour, +134 life |
-| Amulet | Rare **Stellar Amulet** ![](../assets/negchg_B14.jpg) | Shown mods are optimal | Anoint 總督軍領袖 (?) | none | Catalyst: defence / attributes |
-| Rings ×3 | **Andvarius** ![](../assets/negchg_B15.jpg) | **−40% lightning res hard requirement**, can be Vaal'd past | | 3 identical | Catalyst lightning res → −48% max without Vaal; Vaal after that. [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/V5GXoKJlhp) |
+| Amulet | Rare **Stellar Amulet** ![](../assets/negchg_B14.jpg) | Shown mods are optimal | Anoint **Warlord Leader** (總督軍領袖) | none | Catalyst: defence / attributes |
+| Rings ×3 | **[Ventor's Gamble](https://poe2db.tw/us/Ventors_Gamble)** — Gold Ring ![](../assets/negchg_B15.jpg) | **−40% lightning res hard requirement**, can be Vaal'd past | | 3 identical | Catalyst lightning res → −48% max without Vaal; Vaal after that. [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/V5GXoKJlhp) |
 | Charm 2 | **The Black Cat** ![](../assets/negchg_B17.jpg) | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/QLGwOwomtw) |
 | Charms 1, 3 / Jewels | as template | | | | *"No jewel yet — no socket."* |
 
@@ -35,7 +35,7 @@ Ritualist. Early: skip movement speed, prioritise ES/EV.
 
 | Skill | Supports |
 |---|---|
-| Wolf Pack (?) | Loyalty — *"give the wolf one damage-taking and one tanking support"* |
+| Werewolf Pack | Loyalty — *"give the wolf one damage-taking and one tanking support"* |
 | Time of Need · Charge Regulation · Ghost Dance · Barkskin (?) · Blink | as template — *spare Spirit: add a curse or similar* |
 
 ## Current status

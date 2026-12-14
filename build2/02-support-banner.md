@@ -13,7 +13,7 @@ Source: `1.0插旗正式版.xlsx` · **Mercenary → Tactician** · Shared: [00-
 | Slot | Item | Required mods | Sockets | Corruption | Notes |
 |---|---|---|---|---|---|
 | Sceptre | Rare **Shrine Sceptre** "Glyph Weaver" ![](assets/banner_B6.jpg) | **Avoid a Lightning-aura base**: the Banner alt's high aura magnitude would break the negative-lightning setup. Prefixes: flat damage + damage; suffixes via Essence or "炸坟合金" craft, then Vaal | Ally damage, ally movement speed, aura effect | 2/3 sockets, ally damage | Best with aura effect + socketed-item effect |
-| High-flat-damage mace | "Hammer of Faith" (?) ![](../assets/banner_B8.jpg) | Unique or crafted. Physical main → *Blood of the Giant* passive; caster main → use a focus | | | |
+| High-flat-damage mace | **[The Hammer of Faith](https://poe2db.tw/us/The_Hammer_of_Faith)** — Giant Maul (108 Str) ![](../assets/banner_B8.jpg) | Unique or crafted. Physical main → *Blood of the Giant* passive; caster main → use a focus | | | |
 | Helmet | **Alpha's Howl** ![](assets/banner_B8.jpg) | Bound wolf helm | Idol: curse / damage taken | Many sockets | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/q90DvjeLhg) |
 | Body | Rare **Heroic Armour** "Brood Shell" ![](assets/banner_B9.jpg) | Grand Regalia: global defences / res / chaos res / attributes / Spirit. **New base this season is good** — crafted: high Armour/Evasion + res + Evasion→Deflection | Iron / res / attributes | Many sockets | Rune: *Banner skills have 20% increased Aura Magnitudes*; 43% of Armour applies to Elemental damage. [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/OgGXJk0OhE) |
 | Gloves | Rare **Utility Wraps** ![](assets/banner_B10.jpg) | ES/EV + life + Deflection + res + 60% socketed-item effect + life regen | High ES/EV → Iron, otherwise life | Many sockets | |
@@ -36,7 +36,7 @@ Early: skip movement speed, fill everything else first.
 
 | Skill | Supports |
 |---|---|
-| **Wolf Pack (?)** ![](assets/banner_A30.jpg) | Loyalty ![](assets/banner_C30.jpg) |
+| **Werewolf Pack** ![](assets/banner_A30.jpg) | Loyalty ![](assets/banner_C30.jpg) |
 | **Dread Banner** (30 Spirit) ![](assets/banner_A31.jpg) | **Refraction II** ![](assets/banner_C31.jpg) · **Magnified Area II** ![](assets/banner_F31.jpg) · **Prolonged Duration II** ![](assets/banner_I31.jpg) |
 | **Defiance Banner** (30 Spirit) ![](assets/banner_A32.jpg) | Refraction II · Magnified Area II · Prolonged Duration II |
 | **War Banner** (30 Spirit) ![](assets/banner_A33.jpg) | Refraction II · Magnified Area II · Prolonged Duration II · **Daresso's Passion** (Banners need 50 less Glory) ![](assets/banner_L33.jpg) |

@@ -21,13 +21,13 @@ Source: `1.0冰射螺旋狙击正式版.xlsx` — "1.0 official, low-budget 6-pl
 | Slot | Item | Required mods | Sockets | Notes |
 |---|---|---|---|---|
 | Bow (set I) | Rare bow ![](assets/ice_B8.jpg) | Amazon scales with accuracy, so take accuracy (with a ring-type build just go big damage). Prefixes: % physical, flat physical/cold/lightning. Suffixes: projectile levels, extra projectile, attack speed | +1 arrow, elemental gain, Iron rune | Adjust to your ascendancy. Craft yourself |
-| Bow (set II) | **希望之火** "Flame of Hope" (?) — Tribal Bow (?) ![](assets/ice_B9.jpg) | Offhand **fire bow** | — | Grants *Burning Vortex (?)* (燃焰漩渦); 172–471 added fire; 16% attack speed; ignites spread; ignites deal damage 63% faster |
+| Bow (set II) | **[The Flame of Hope](https://poe2db.tw/us/The_Flame_of_Hope)** (希望之火) — Tribal Bow ![](assets/ice_B9.jpg) | Offhand **fire bow** | — | Grants *Blazing Vortex* (燃焰漩渦); 172–471 added fire; 16% attack speed; ignites spread; ignites deal damage 63% faster |
 | Body | Rare evasion vest, corrupted ![](assets/ice_B10.jpg) | Pure evasion or ES/EV both fine; Spirit can come from the amulet instead. Suffixes: res + Deflection | — | 1810 evasion, +56 Spirit, 25% evasion→Deflection |
 | Ring 1 | Rare **Gold Ring** ![](assets/ice_B11.jpg) | Flat damage + res + attributes; rarity as you like | — | Usually under 10 Divine |
 | Ring 2 | Rare **Amethyst Ring** ![](assets/ice_B12.jpg) | same | — | |
 | Belt (early/mid) | Rare **Double Belt** ![](assets/ice_B13.jpg) | Life, res, attributes | Upgrade: [Mage's Legacy](https://poe2db.tw/tw/Mages_Legacy) | +105 life, +102 mana, +181 armour, +25 Str, fire/lightning res |
 | Amulet | Rare **Gold Amulet** ![](assets/ice_B14.jpg) | Just find **+3 projectile levels**; other usable mods are a bonus. Author's cost 6 Divine | Anoint **Killer Instinct** ![](assets/ice_G14.jpg) | +37 Spirit, 16% damage recouped as life, 49% increased evasion from body armour. Killer Instinct: 40% attack damage on Full Life, 60% on Low Life |
-| Quiver | **Cadiro's Gambit (?)** — Primed Quiver ![](assets/ice_B15.jpg) | Rarity quiver | — | Can Vaal it yourself |
+| Quiver | **Cadiro's Gambit** — Primed Quiver ![](assets/ice_B15.jpg) | Rarity quiver | — | Can Vaal it yourself |
 | Helmet | Rare evasion hood ![](assets/ice_B16.jpg) | — | — | +170 life, 34% rarity, 18 regen, 20% evasion→Deflection |
 | Gloves | Rare **War Wraps (?)** ![](assets/ice_B17.jpg) | ES/EV base with flat damage, then attributes + res; spare → Deflection | Attack-speed / flat-physical rune, Iron, res/attribute | |
 | Boots | Rare ES/EV boots ![](assets/ice_B18.jpg) | Prefixes: movement speed / ES-EV / life. Suffixes: res / Deflection / rarity | Movement-speed rune, Iron or life | 30% MS, +132 life (+75 rune) |
@@ -50,7 +50,7 @@ Source: `1.0冰射螺旋狙击正式版.xlsx` — "1.0 official, low-budget 6-pl
 | Skill | Supports | Note |
 |---|---|---|
 | **Ice Shot** (23) ![](assets/ice_A32.jpg) | Elemental Armament II ![](assets/ice_C32.jpg) · 霜咬 II "Frostbite II" (?) ![](assets/ice_E32.jpg) · **Rapid Attacks II** ![](assets/ice_G32.jpg) · **Chain III** ![](assets/ice_I32.jpg) · 審慎 "Deliberation" (?) ![](assets/ice_L32.jpg) | |
-| **Burning Vortex (?)** — fire bow, set II, 8 s CD ![](assets/ice_A33.jpg) | Cooldown Recovery II ![](assets/ice_C33.jpg) · Elemental Armament II · Deliberation (?) · Concentrated Effect ![](assets/ice_I33.jpg) | |
+| **Blazing Vortex** — fire bow, set II, 8 s CD ![](assets/ice_A33.jpg) | Cooldown Recovery II ![](assets/ice_C33.jpg) · Elemental Armament II · Deliberation (?) · Concentrated Effect ![](assets/ice_I33.jpg) | |
 | **Barrage** (2 s CD) ![](assets/ice_A34.jpg) | Cooldown Recovery II · **Perpetual Charge** ![](assets/ice_E34.jpg) · 能量球增強 "Power Charge Enhancement" (?) ![](assets/ice_G34.jpg) | |
 | **Snipe** (22) ![](assets/ice_A35.jpg) | Elemental Armament II · Window of Opportunity II ![](assets/ice_E35.jpg) · Concentrated Effect · 堅忍 II "Fortitude II" (?) ![](assets/ice_I35.jpg) · Elemental Focus ![](assets/ice_L35.jpg) | |
 | **Herald of Thunder** (30 Spirit) ![](assets/ice_A36.jpg) | Elemental Armament II · Magnified Area II ![](assets/ice_E36.jpg) · Elemental Focus · **Precision II** (+20 Spirit) ![](assets/ice_I36.jpg) | "Short on Spirit: skip this Herald, and Precision too." |

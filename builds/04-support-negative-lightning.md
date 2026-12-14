@@ -23,8 +23,8 @@ Source: `1.0负电云版.xlsx` · Class: **Huntress → Ritualist** · Shared pa
 | Boots | After launch | see template | Movement speed + Iron | Many sockets | same | Search yourself |
 | Belt (early) | **Ingenuity** ![](../assets/chaos_B12.jpg) | Used to reach −200 lightning res; if already −200, switch to crafted | — | none | Wear it in party while res is above −200 | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/nr0y9O39T0) |
 | Belt 2 | Crafted | Armour + Str + res | | | | Search yourself |
-| Amulet | Rare **Stellar Amulet** ![](../assets/negchg_B14.jpg) | Shown mods are optimal | Anoint 總督軍領袖 (?) | none | Catalyst: defence / attributes | Search yourself |
-| Rings (×3 identical) | **Andvarius** — Gold Ring ![](../assets/negchg_B15.jpg) | **−40% Lightning res is a hard requirement**; can be Vaal'd past it; rest as you like | none | — | Catalyst on lightning res reaches −48% max without Vaal; Vaal after that to go past | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/V5GXoKJlhp) |
+| Amulet | Rare **Stellar Amulet** ![](../assets/negchg_B14.jpg) | Shown mods are optimal | Anoint **Warlord Leader** (總督軍領袖) | none | Catalyst: defence / attributes | Search yourself |
+| Rings (×3 identical) | **Ventor's Gamble** — Gold Ring ![](../assets/negchg_B15.jpg) | **−40% Lightning res is a hard requirement**; can be Vaal'd past it; rest as you like | none | — | Catalyst on lightning res reaches −48% max without Vaal; Vaal after that to go past | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/V5GXoKJlhp) |
 | Charm 1 | Nascent Hope | | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/rPVX3YVgHQ) |
 | Charm 2 | **The Black Cat** — Grounding Charm ![](../assets/negchg_B17.jpg) | Used when Shocked; lightning damage of enemies hitting you is Unlucky | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/QLGwOwomtw) |
 | Charm 3 | The Fall of the Axe | | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/d8LXQMK3UJ) |
@@ -34,7 +34,7 @@ Source: `1.0负电云版.xlsx` · Class: **Huntress → Ritualist** · Shared pa
 ### Key item details
 
 - **Doryani's Prototype:** 1266 Armour / 416 Evasion; (50–100)% increased Armour and Evasion; +100% of Armour also applies to Lightning damage taken; Lightning Resistance does not affect Lightning damage taken; enemies in your Presence have Lightning Resistance equal to yours.
-- **Andvarius:** (−40–40)% to Fire, Cold and Lightning res; ±rarity; +(0–80) life; +(0–20) Spirit.
+- **Ventor's Gamble:** (−40–40)% to Fire, Cold and Lightning res; ±rarity; +(0–80) life; +(0–20) Spirit.
 - **Stellar Amulet (rare):** 33% max ES, 49% armour, 28% global defences, +35% fire res, +22 all attributes, +33 Str.
 - **Sacred Flame:** grants Purity of Fire; gain (40–60)% damage as extra (Fire); allies in Presence regenerate % life per second; enemies in Presence have lower elemental res (lines truncated in screenshot).
 
