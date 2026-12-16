@@ -14,6 +14,8 @@ debuffs are stacked onto the main character.
 > **New:** [`build2/`](build2/README.md) — the official, tested 1.0 versions of all six builds. The files below are the pre-launch theorycraft.
 >
 > **Gear check:** [`testbuild2/`](testbuild2/README.md) — every build2 item verified against poe2db (official names, bases, mod ranges, 1.0 changes, corrections).
+>
+> **Update:** [`build3/`](build3/README.md) — later revision of the Ice Shot main (new bow/helmet/amulet, Greater Assault Affinity jewel, 200% rarity, 3.1M party DPS, alt movement-speed tips).
 
 
 | File | Role | Class / Ascendancy (from screenshots) | What it gives the party |
