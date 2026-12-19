@@ -16,6 +16,8 @@ debuffs are stacked onto the main character.
 > **Gear check:** [`testbuild2/`](testbuild2/README.md) — every build2 item verified against poe2db (official names, bases, mod ranges, 1.0 changes, corrections).
 >
 > **Update:** [`build3/`](build3/README.md) — later revision of the Ice Shot main (new bow/helmet/amulet, Greater Assault Affinity jewel, 200% rarity, 3.1M party DPS, alt movement-speed tips).
+>
+> **Solo builds:** [`build4/`](build4/README.md) — two Ritualist guides from Word docs: budget Oil Grenade ignite crossbow, and an expensive 1000-Int Infernal Step / Eviscerate.
 
 
 | File | Role | Class / Ascendancy (from screenshots) | What it gives the party |
