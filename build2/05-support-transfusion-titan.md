@@ -24,7 +24,7 @@ Source: `1.0输血正式版.xlsx` — "1.0 Transfusion Titan" · **Warrior → T
 | Ring 2 | Rare **Amethyst Ring** ![](assets/transf_B15.jpg) | Same as ring 1 | | | Catalyst: Life |
 | Charms | as template | | | | |
 | Jewel 1 | Rare **Ruby** ![](../assets/transf_B21.jpg) | Presence area, Life Recovery rate, Block chance | | | *"I have neither jewel yet — but these two are the endgame ones."* |
-| Jewel 2 | **Grand Spectrum** ×3 ![](../assets/transf_B22.jpg) | Three life Grand Spectrums | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/Z6M29qQ8fQ) |
+| Jewel 2 | **Grand Spectrum** ×3 ![](../assets/transf_B22.jpg) | Three life Grand Spectrums | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAClVOywqDMBD8lzmHgvEg7K8UkdSsZUsaxaxtJeTfS-rFzmmGYR4ZSZ1uCZQxLypzBCHxuK3uFhjF_PwEumbovjAILnoYTBKU18MQDwJ_liCj6KUGhra1tum6poHBy4WN68BTIsgWAy-p1nvQ5ELi0pf-1HgsDSd9oqNTvs_r_nf4wW8OKBVfskerANEAAAA)
 
 ## Passive tree
 
