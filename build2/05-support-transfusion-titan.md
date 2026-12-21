@@ -10,8 +10,8 @@ Source: `1.0输血正式版.xlsx` — "1.0 Transfusion Titan" · **Warrior → T
 
 ## Gear
 
-| Slot | Item | Required mods | Sockets | Corruption | Notes |
-|---|---|---|---|---|---|
+| Slot | Item | Required mods | Sockets | Corruption | Notes | Notes2 |
+|---|---|---|---|---|---|---|
 | Sceptre | **Guiding Palm of the Heart** — Shrine Sceptre ![](assets/transf_B6.jpg) | Any of the three res bases. *Allies gain X% of your base Life Regeneration* as high as possible — **Vaal past max up to 62%** | Ally damage, ally MS, aura effect | Vaal past max | Author's: **61%**; gain 29% as extra fire; grants Purifying Flame. Only the first Vaal can add a socket or go past max — no "past max + 3 sockets" |
 | Shield | **Rise of the Phoenix** — Omen Crest Shield ![](assets/transf_B7.jpg) | Svalinn works, or any shield with % life | % life regen/s, or +max life if short | Many | +150 life rune; **regenerate 3% of Life/s** (+3% on Low Life); +5% max fire res |
 | Helmet | **Alpha's Howl** ![](assets/transf_B8.jpg) | | % life regen/s | Many | Rune: 0.9% life regen/s |
