@@ -1,6 +1,6 @@
 # Support alt — Transfusion Titan / Life Regeneration + Rage (official 1.0)
 
-Source: `1.0输血1.1.xlsx` ("updates from row 34") · **Warrior → Titan** · Shared: [build2 shared template](../build2/00-shared-support-template.md) · Previous version: [build2/05](../build2/05-support-transfusion-titan.md)
+Source: `1.0输血1.1.xlsx` ("updates from row 34") · **Warrior → Titan** · Shared: [shared template](00-shared-support-template.md)
 
 ## Overview
 
@@ -14,17 +14,17 @@ Source: `1.0输血1.1.xlsx` ("updates from row 34") · **Warrior → Titan** · 
 | --- | --- | --- | --- | --- | --- |
 | Sceptre | **Guiding Palm of the Mind** — Shrine Sceptre ![](assets/transf_B6.jpg) | **Cold or Lightning Purity base.** Fire is already taken by the negative-lightning alt's Sacred Flame; a second Fire base would cost the party one aura | Ally damage | Push *X% of your Base Life Regeneration is granted to Allies in your Presence* past its maximum | Only the first corruption can add a socket or go past the maximum; a second one only adds an extra modifier. So "past maximum + 3 sockets" does not exist |
 | Shield | **[Rise of the Phoenix](https://poe2db.tw/us/Rise_of_the_Phoenix)** — Omen Crest Shield ![](assets/transf_B7.jpg) | Svalinn also works, or any other shield with % maximum Life | % Life Regeneration per second, or maximum Life if you are short | More sockets | |
-| Helmet | **[Alpha's Howl](https://poe2db.tw/us/Alphas_Howl)** ![](../build2/assets/transf_B8.jpg) | Fixed choice | % Life Regeneration per second | More sockets | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/q90DvjeLhg) |
+| Helmet | **[Alpha's Howl](https://poe2db.tw/us/Alphas_Howl)** ![](assets/b2_transf_B8.jpg) | Fixed choice | % Life Regeneration per second | More sockets | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/q90DvjeLhg) |
 | Body | **[Morior Invictus](https://poe2db.tw/us/Morior_Invictus)** — Grand Regalia ![](assets/transf_B9.jpg) | Life + Life Regeneration required. Third: global defences / Resistances / Chaos Resistance / Attributes | Life / 0.5% Life Regeneration per second | 5 sockets | "Five sockets cost 10× as much as four, so I make do." [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/OgGXJk0OhE) |
 | Gloves | **Wrath Grip** — Grand Bracers ![](assets/transf_B10.jpg) | Evasion/Energy Shield base | Life / 0.5% Life Regeneration per second | With two sockets, one suffix **must** be 60% increased effect of Socketed Items | "This one turned out nicely, so I just use it" |
 | Boots | **Grim Road** — Charmed Shoes ![](assets/transf_B11.jpg) | Evasion/Energy Shield base | Life / 0.5% Life Regeneration per second | More sockets | With several sockets, also take the 60% increased effect of Socketed Items suffix |
-| Belt | Rare belt ![](../build2/assets/transf_B12.jpg) | Life + Armour + Strength + Resistances + Life Regeneration | — | — | |
-| Amulet | **[Xoph's Blood](https://poe2db.tw/us/Xophs_Blood)** — Amber Amulet ![](assets/transf_B13.jpg) | **20% increased maximum Life, perfect roll**, with a Life catalyst. The other modifiers do not matter | Anoint **Thickened Arteries** ![](../build2/assets/transf_G13.jpg) | Ideally maximum Life past its maximum | The anointed passive is a long detour on the tree. There are better-connected ones further down; pick another if you like |
+| Belt | Rare belt ![](assets/b2_transf_B12.jpg) | Life + Armour + Strength + Resistances + Life Regeneration | — | — | |
+| Amulet | **[Xoph's Blood](https://poe2db.tw/us/Xophs_Blood)** — Amber Amulet ![](assets/transf_B13.jpg) | **20% increased maximum Life, perfect roll**, with a Life catalyst. The other modifiers do not matter | Anoint **Thickened Arteries** ![](assets/b2_transf_G13.jpg) | Ideally maximum Life past its maximum | The anointed passive is a long detour on the tree. There are better-connected ones further down; pick another if you like |
 | Ring 1 | **Victory Grip** — Ruby Ring ![](assets/transf_B14.jpg) | Best base: a 40-Quality Breach ring or a 6% maximum Life Breach ring; anything usable is fine | — | None | Catalyst: Life |
 | Ring 2 | **Pain Grip** — Sapphire Ring ![](assets/transf_B15.jpg) | Same | — | None | Catalyst: Life |
-| Charm 1 | ![](../assets/banner_B17.jpg) | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/rPVX3YVgHQ) |
-| Charm 2 | ![](../assets/banner_B18.jpg) | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/6z2mPYLqUG) |
-| Charm 3 | ![](../assets/banner_B19.jpg) | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/d8LXQMK3UJ) |
+| Charm 1 | ![](assets/b1_banner_B17.jpg) | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/rPVX3YVgHQ) |
+| Charm 2 | ![](assets/b1_banner_B18.jpg) | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/6z2mPYLqUG) |
+| Charm 3 | ![](assets/b1_banner_B19.jpg) | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/d8LXQMK3UJ) |
 | Jewel 1 | **[Split Personality](https://poe2db.tw/us/Split_Personality)** — Ruby ![](assets/transf_B20.jpg) | Allocate from the Ranger's starting point | | | Adds Movement Speed. "Do as you like; this is how I did it" |
 | Jewel 2 | **[From Nothing](https://poe2db.tw/us/From_Nothing)** — Diamond, Lord of the Wilds ![](assets/transf_B21.jpg) | — | | | Gets the shield back |
 
@@ -51,20 +51,20 @@ The tree is for **level 90**; red note on the screenshot: "two jewel sockets". A
 
 | Skill | Supports |
 | --- | --- |
-| **Werewolf Pack** ![](../build2/assets/transf_A26.jpg) | Loyalty ![](../build2/assets/transf_C26.jpg) |
-| **Charge Regulation** ![](../build2/assets/transf_A27.jpg) | Vitality I ![](../build2/assets/transf_C27.jpg) |
-| **Magma Barrier** ![](../build2/assets/transf_A28.jpg) | Vitality II |
-| **Ghost Dance** ![](../build2/assets/transf_A29.jpg) | Cooldown Recovery II ![](../build2/assets/transf_C33.jpg) — *optional: "I can't see any effect from it"* |
-| **Barkskin** (?) ![](../build2/assets/transf_A30.jpg) | Prolonged Duration II |
-| **Overwhelming Presence** ![](../build2/assets/transf_A31.jpg) | — |
-| **Dark Effigy** (totem) ![](../build2/assets/transf_A32.jpg) | — |
-| **Blink** ![](../build2/assets/transf_A33.jpg) | Cooldown Recovery II — *VE support lets you cast Blink without Spirit* |
+| **Werewolf Pack** ![](assets/b2_transf_A26.jpg) | Loyalty ![](assets/b2_transf_C26.jpg) |
+| **Charge Regulation** ![](assets/b2_transf_A27.jpg) | Vitality I ![](assets/b2_transf_C27.jpg) |
+| **Magma Barrier** ![](assets/b2_transf_A28.jpg) | Vitality II |
+| **Ghost Dance** ![](assets/b2_transf_A29.jpg) | Cooldown Recovery II ![](assets/b2_transf_C33.jpg) — *optional: "I can't see any effect from it"* |
+| **Barkskin** (?) ![](assets/b2_transf_A30.jpg) | Prolonged Duration II |
+| **Overwhelming Presence** ![](assets/b2_transf_A31.jpg) | — |
+| **Dark Effigy** (totem) ![](assets/b2_transf_A32.jpg) | — |
+| **Blink** ![](assets/b2_transf_A33.jpg) | Cooldown Recovery II — *VE support lets you cast Blink without Spirit* |
 
 **How the party gets Rage:** one passive gives you Rage when you place a Totem. Another gives Allies Rage every second after you gain Rage. Together, Allies get Rage at almost no cost.
 
 > **Timing:** place the Totem **once every 5 seconds**. Any faster and the Titan's own Rage fills up, so it stops gaining Rage and no longer triggers the ally Rage.
 >
-> The author automates this with an alt-follow script ([settings screenshot](../build2/assets/transf_R32.jpg)).
+> The author automates this with an alt-follow script ([settings screenshot](assets/b2_transf_R32.jpg)).
 >
 > ⚠️ Follow/automation scripts are third-party software and can break the Path of Exile Terms of Use, with a risk of account action. Placing the Totem by hand about every 5 seconds has the same effect.
 

@@ -1,6 +1,6 @@
 # Support alt — Banner (official 1.0)
 
-Source: `1.0插旗1.1.xlsx` ("update at row 40") · **Mercenary → Tactician** · Shared: [build2 shared template](../build2/00-shared-support-template.md) · Previous version: [build2/02](../build2/02-support-banner.md)
+Source: `1.0插旗1.1.xlsx` ("update at row 40") · **Mercenary → Tactician** · Shared: [shared template](00-shared-support-template.md)
 
 ## Overview
 
@@ -18,13 +18,13 @@ Source: `1.0插旗1.1.xlsx` ("update at row 40") · **Mercenary → Tactician** 
 | Body | **Plague Coat** — Heroic Armour ![](assets/banner_B9.jpg) | Base with 20% Banner aura Magnitudes; high Armour/Evasion + Resistances + Evasion → Deflection, or Armour applies to Elemental Damage | Iron Rune, or fill Resistances / Attributes | Sockets | If your Attributes are fine you can buy a cheap one and gamble the Corruption, but the author does not recommend it |
 | Gloves | **Corruption Claw** — Secured Wraps ![](assets/banner_B10.jpg) | High Evasion/Energy Shield + Life + Deflection + Resistances + 60% increased effect of Socketed Items + Life Regeneration | High Evasion/ES → Iron Rune, otherwise Life | Sockets | "Won't get one-shot any time soon" |
 | Boots | **Hypnotic Spur** — Daggerfoot Shoes ![](assets/banner_B11.jpg) | High Movement Speed + Evasion/Energy Shield + Life + Deflection + Resistances + Str/Int + Life Regeneration | Movement Speed + Life / % Life Regeneration | Sockets | With several sockets, take the 60% increased effect of Socketed Items suffix |
-| Belt | **[Darkness Enthroned](https://poe2db.tw/us/Darkness_Enthroned)** — Fine Belt ![](../build2/assets/banner_B12.jpg) | **97%+ effect** | — | None | |
-| Amulet | **Damnation Clasp** — Gold Amulet ![](assets/banner_B13.jpg) | Prefixes: flat / % Energy Shield or Evasion. Suffixes: Resistances, aura Magnitudes, Attributes | Anoint **Mass Rejuvenation** ![](../build2/assets/banner_G13.jpg) | None | The anoint helps the Transfusion alt; swap it for aura Magnitudes if you like. The author's own amulet has **The Howling Primate** |
+| Belt | **[Darkness Enthroned](https://poe2db.tw/us/Darkness_Enthroned)** — Fine Belt ![](assets/b2_banner_B12.jpg) | **97%+ effect** | — | None | |
+| Amulet | **Damnation Clasp** — Gold Amulet ![](assets/banner_B13.jpg) | Prefixes: flat / % Energy Shield or Evasion. Suffixes: Resistances, aura Magnitudes, Attributes | Anoint **Mass Rejuvenation** ![](assets/b2_banner_G13.jpg) | None | The anoint helps the Transfusion alt; swap it for aura Magnitudes if you like. The author's own amulet has **The Howling Primate** |
 | Ring 1 | **Sorrow Band** — Amethyst Ring ![](assets/banner_B14.jpg) | Prefix: flat Evasion. Suffixes: Resistances ×4 + all Attributes / Strength | — | None | Mainly there for the **Strength to equip the mace** |
 | Ring 2 | **Gloom Finger** — Topaz Ring ![](assets/banner_B15.jpg) | Same | — | None | Same |
-| Charm 1 | ![](../assets/banner_B17.jpg) | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/rPVX3YVgHQ) |
-| Charm 2 | ![](../assets/banner_B18.jpg) | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/6z2mPYLqUG) |
-| Charm 3 | ![](../assets/banner_B19.jpg) | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/d8LXQMK3UJ) |
+| Charm 1 | ![](assets/b1_banner_B17.jpg) | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/rPVX3YVgHQ) |
+| Charm 2 | ![](assets/b1_banner_B18.jpg) | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/6z2mPYLqUG) |
+| Charm 3 | ![](assets/b1_banner_B19.jpg) | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/d8LXQMK3UJ) |
 | Flask | Any | | | | A Mana Flask that refills or triggers by itself is enough |
 | Jewel 1 | Ruby | Presence area, Banner area, Glory generation | | | The author runs Movement Speed instead |
 | Jewel 2 | **[Split Personality](https://poe2db.tw/us/Split_Personality)** — Ruby ![](assets/banner_B21.jpg) | Allocate from the Ranger's starting point | | | Used for Movement Speed |
@@ -54,18 +54,18 @@ Skip Movement Speed at first and fill everything else. The tree shown is **level
 
 | Skill | Supports |
 | --- | --- |
-| **Werewolf Pack** ![](../build2/assets/banner_A30.jpg) | Loyalty ![](../build2/assets/banner_C30.jpg) |
-| **Dread Banner** ![](../build2/assets/banner_A31.jpg) | Refraction II ![](../build2/assets/banner_C31.jpg) · Magnified Area II ![](../build2/assets/banner_F31.jpg) · Prolonged Duration II ![](../build2/assets/banner_I31.jpg) |
-| **Defiance Banner** ![](../build2/assets/banner_A32.jpg) | Refraction II · Magnified Area II · Prolonged Duration II |
-| **War Banner** ![](../build2/assets/banner_A33.jpg) | Refraction II · Magnified Area II · Prolonged Duration II · Daresso's Passion ![](../build2/assets/banner_L33.jpg) |
-| **Ghost Dance** ![](../build2/assets/banner_A34.jpg) | Cooldown Recovery II ![](../build2/assets/banner_C34.jpg) |
-| **Charge Regulation** ![](../build2/assets/banner_A35.jpg) | — |
-| **Blasphemy** ![](../build2/assets/banner_A36.jpg) | Temporal Chains ![](../build2/assets/banner_C36.jpg) · Heightened Curse ![](../build2/assets/banner_I36.jpg) · 儀式詛咒 "Ritualistic Curse" (?) ![](../build2/assets/banner_L36.jpg) · Magnified Area II |
-| **Withering Presence** ![](../build2/assets/banner_A37.jpg) | — |
-| **Barkskin** (?) ![](../build2/assets/banner_A38.jpg) | Prolonged Duration II |
-| **Blink** ![](../build2/assets/banner_A39.jpg) | Cooldown Recovery II ![](../build2/assets/banner_C39.jpg) · Rapid Casting II ![](../build2/assets/banner_F39.jpg) — *VE support lets you cast Blink without Spirit* |
+| **Werewolf Pack** ![](assets/b2_banner_A30.jpg) | Loyalty ![](assets/b2_banner_C30.jpg) |
+| **Dread Banner** ![](assets/b2_banner_A31.jpg) | Refraction II ![](assets/b2_banner_C31.jpg) · Magnified Area II ![](assets/b2_banner_F31.jpg) · Prolonged Duration II ![](assets/b2_banner_I31.jpg) |
+| **Defiance Banner** ![](assets/b2_banner_A32.jpg) | Refraction II · Magnified Area II · Prolonged Duration II |
+| **War Banner** ![](assets/b2_banner_A33.jpg) | Refraction II · Magnified Area II · Prolonged Duration II · Daresso's Passion ![](assets/b2_banner_L33.jpg) |
+| **Ghost Dance** ![](assets/b2_banner_A34.jpg) | Cooldown Recovery II ![](assets/b2_banner_C34.jpg) |
+| **Charge Regulation** ![](assets/b2_banner_A35.jpg) | — |
+| **Blasphemy** ![](assets/b2_banner_A36.jpg) | Temporal Chains ![](assets/b2_banner_C36.jpg) · Heightened Curse ![](assets/b2_banner_I36.jpg) · 儀式詛咒 "Ritualistic Curse" (?) ![](assets/b2_banner_L36.jpg) · Magnified Area II |
+| **Withering Presence** ![](assets/b2_banner_A37.jpg) | — |
+| **Barkskin** (?) ![](assets/b2_banner_A38.jpg) | Prolonged Duration II |
+| **Blink** ![](assets/b2_banner_A39.jpg) | Cooldown Recovery II ![](assets/b2_banner_C39.jpg) · Rapid Casting II ![](assets/b2_banner_F39.jpg) — *VE support lets you cast Blink without Spirit* |
 
-Changed from build2: **Enfeeble is gone from Blasphemy**, and Barkskin now has Prolonged Duration II.
+Changed from the previous sheet: **Enfeeble is gone from Blasphemy**, and Barkskin now has Prolonged Duration II.
 
 ## Current status
 

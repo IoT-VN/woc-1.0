@@ -21,26 +21,26 @@ This is the end-game variant of [02 — Main DPS, low-budget version](02-main-ic
 | Slot | Item | Required mods | Sockets | Notes |
 |---|---|---|---|---|
 | Weapon set I | **Foe Bane**, Obliterator Bow<br>![](assets/ring_B8.jpg) | Amazon scales with Accuracy, so include it; the ring version can go for pure damage.<br>**Prefixes:** % increased Physical Damage, flat Physical / Cold / Lightning.<br>**Suffixes:** Level of Projectile Skills, additional Projectile, Attack Speed | +1 Arrow, Gain as Extra Elemental Damage, Iron Rune | Choose to suit your Ascendancy. Self-crafted; search yourself |
-| Weapon set II | [The Flame of Hope](https://poe2db.tw/us/The_Flame_of_Hope), Tribal Bow<br>![](../build2/assets/ice_B9.jpg) | Off-hand fire bow (grants Blazing Vortex) | — | — |
+| Weapon set II | [The Flame of Hope](https://poe2db.tw/us/The_Flame_of_Hope), Tribal Bow<br>![](assets/b2_ice_B9.jpg) | Off-hand fire bow (grants Blazing Vortex) | — | — |
 | Body Armour | [Morior Invictus](https://poe2db.tw/us/Morior_Invictus), Grand Regalia<br>![](assets/ring_B10.jpg) | Pure Evasion or Energy Shield / Evasion. Spirit can come from the amulet instead. Suffixes: resistances, then Deflection | see rolls below | — |
 | Ring 1 | **Woe Eye**, Gold Ring<br>![](assets/ring_B11.jpg) | Flat damage + resistances + Attributes; rarity as your budget allows | — | Usually under 10 Divine Orbs |
 | Ring 2 | [Andvarius](https://poe2db.tw/us/Andvarius), Gold Ring<br>![](assets/ring_B12.jpg) | Same as ring 1 | — | "For the duplicated ring, copy this one" (Kalandra's Touch reflects the opposite ring) |
-| Belt 1 (early / mid) | Double Belt<br>![](../build2/assets/ice_B13.jpg) | Life, resistances, Attributes | — | See [Mage's Legacy](https://poe2db.tw/tw/Mages_Legacy) |
+| Belt 1 (early / mid) | Double Belt<br>![](assets/b2_ice_B13.jpg) | Life, resistances, Attributes | — | See [Mage's Legacy](https://poe2db.tw/tw/Mages_Legacy) |
 | Belt 2 | [Headhunter](https://poe2db.tw/us/Headhunter), Heavy Belt<br>![](assets/ring_B14.jpg) | — | — | The sheet labels this one "early / mid" as well |
 | Amulet | **Behemoth Noose**, Gold Amulet<br>![](assets/ring_B15.jpg) | As shown | Anoint: **Overflowing Power**<br>![](assets/ring_G15.jpg) | The anoint gives +1 to Maximum Power Charges |
 | Off-hand set | [Adonia's Ego](https://poe2db.tw/us/Adonias_Ego), Siphoning Wand<br>![](assets/ring_B16.jpg) | +1 to Maximum Power Charges | — | You can Vaal it yourself |
 | Helmet | **Ghoul Veil**, Ancestral Tiara<br>![](assets/ring_B17.jpg) | High Energy Shield + rarity | — | Corrupt for +1 to Maximum Power Charges |
 | Gloves | **Brimstone Fingers**, Grand Bracers<br>![](assets/ring_B18.jpg) | Energy Shield / Evasion base recommended. Rarity + Level of Projectile Skills first, then Attributes and resistances; spare affixes into Deflection | Attack Speed, flat Physical, Iron Rune, resistance or Attribute | Self-crafted; search yourself |
 | Boots | **Vortex League**, Daggerfoot Shoes<br>![](assets/ring_B19.jpg) | **Prefixes:** Movement Speed, Energy Shield / Evasion, Life.<br>**Suffixes:** resistances, Deflection, rarity | Movement Speed, Iron Rune or Life | Self-crafted; search yourself |
-| Jewel 1 | Emerald<br>![](../build2/assets/ice_B19.jpg) | Increased damage, Attack Speed, Critical Damage Bonus. A Sapphire also works: increased Elemental Damage, Energy Shield, Magnitude of Shock | — | Self-crafted; search yourself |
+| Jewel 1 | Emerald<br>![](assets/b2_ice_B19.jpg) | Increased damage, Attack Speed, Critical Damage Bonus. A Sapphire also works: increased Elemental Damage, Energy Shield, Magnitude of Shock | — | Self-crafted; search yourself |
 | Jewel 2 | [Heart of the Well](https://poe2db.tw/us/Heart_of_the_Well), Diamond<br>![](assets/ring_B21.jpg) | Two "Gain as Extra" mods | — | — |
 | Jewel 3 | [Flesh Crucible](https://poe2db.tw/us/Flesh_Crucible), Diamond<br>![](assets/ring_B22.jpg) | **Blood Magic** | — | — |
-| Jewel 4 | **Pale Sovereign's Demand**, Diamond<br>![](assets/ring_B23.jpg) | Take the highest *Assault* Affinity | — | Affinity table: [build3](../build3/01-main-ice-shot-updated.md) |
+| Jewel 4 | **Pale Sovereign's Demand**, Diamond<br>![](assets/ring_B23.jpg) | Take the highest *Assault* Affinity | — | Affinity table: [base guide](02b-main-ice-shot-base-guide.md) |
 | Jewel 5 | [From Nothing](https://poe2db.tw/us/From_Nothing), Diamond<br>![](assets/ring_B24.jpg) | Radius of **Lord of the Wilds** | — | Used to allocate **Zealot's Oath**<br>![](assets/ring_G24.jpg) |
-| Charm 1 | Thawing Charm<br>![](../build2/assets/ice_B21.jpg) | Freeze removal — required | — | — |
-| Charm 2 | Silver Charm<br>![](../build2/assets/ice_B22.jpg) | — | — | Optional: swap for rarity, Onslaught, etc. |
-| Charm 3 | Stone Charm<br>![](../build2/assets/ice_B23.jpg) | Stun immunity — required | — | — |
-| Flask | Ultimate Life Flask<br>![](../build2/assets/ice_B24.jpg) | Not critical; with the Transfusion alt you rarely need to drink | — | [Trade search](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/pJWX9kd5C0) |
+| Charm 1 | Thawing Charm<br>![](assets/b2_ice_B21.jpg) | Freeze removal — required | — | — |
+| Charm 2 | Silver Charm<br>![](assets/b2_ice_B22.jpg) | — | — | Optional: swap for rarity, Onslaught, etc. |
+| Charm 3 | Stone Charm<br>![](assets/b2_ice_B23.jpg) | Stun immunity — required | — | — |
+| Flask | Ultimate Life Flask<br>![](assets/b2_ice_B24.jpg) | Not critical; with the Transfusion alt you rarely need to drink | — | [Trade search](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/pJWX9kd5C0) |
 
 ### Author's rolls
 
@@ -75,15 +75,15 @@ Ranges are the ones printed on the item.
 | Skill | Supports | Note |
 |---|---|---|
 | **Pinnacle of Power**<br>![](assets/ring_A33.jpg) | Perpetual Charge ![](assets/ring_C33.jpg)<br>Prolonged Duration II ![](assets/ring_E33.jpg)<br>Heightened Charges ![](assets/ring_G33.jpg)<br>Cooldown Recovery II ![](assets/ring_I33.jpg) | Granted by Adonia's Ego. 93 Mana, 4.00 s cooldown, instant |
-| **Ice Shot**<br>![](../build2/assets/ice_A32.jpg) | Elemental Armament II ![](../build2/assets/ice_C32.jpg)<br>**Embitter** ![](assets/ring_E34.jpg)<br>Rapid Attacks II ![](../build2/assets/ice_G32.jpg)<br>Chain III ![](../build2/assets/ice_I32.jpg)<br>**Execute III** ![](assets/ring_L34.jpg) | — |
-| **Blazing Vortex**<br>![](../build2/assets/ice_A33.jpg) | Cooldown Recovery II ![](../build2/assets/ice_C33.jpg)<br>**Durability II** ![](assets/ring_E35.jpg)<br>**Overabundance II** ![](assets/ring_G35.jpg)<br>Concentrated Effect ![](../build2/assets/ice_I33.jpg) | Weapon set II. The sheet shows the Durability II picture twice in this row |
-| **Barrage**<br>![](../build2/assets/ice_A34.jpg) | Cooldown Recovery II ![](../build2/assets/ice_C34.jpg)<br>Perpetual Charge ![](../build2/assets/ice_E34.jpg)<br>Heightened Charges ![](../build2/assets/ice_G34.jpg) | — |
-| **Snipe**<br>![](../build2/assets/ice_A35.jpg) | Elemental Armament II ![](../build2/assets/ice_C35.jpg)<br>Window of Opportunity II ![](../build2/assets/ice_E35.jpg)<br>Concentrated Effect ![](../build2/assets/ice_G35.jpg)<br>堅忍 II "Fortitude II" (?) ![](../build2/assets/ice_I35.jpg)<br>**Execute III** ![](assets/ring_L34.jpg) | Execute III replaces Elemental Focus |
-| **Herald of Thunder**<br>![](../build2/assets/ice_A36.jpg) | Elemental Armament II ![](../build2/assets/ice_C36.jpg)<br>Magnified Area II ![](../build2/assets/ice_E36.jpg)<br>**Execute III** ![](assets/ring_L34.jpg)<br>Precision II ![](../build2/assets/ice_I36.jpg) | Short on Spirit: skip this Herald, and Precision too. The sheet shows the Execute III picture twice in this row |
-| **Herald of Ice**<br>![](../build2/assets/ice_A37.jpg) | Magnified Area II ![](../build2/assets/ice_C37.jpg)<br>Cold Attunement ![](../build2/assets/ice_E37.jpg)<br>Elemental Armament II ![](../build2/assets/ice_G37.jpg)<br>Deadly Herald ![](../build2/assets/ice_I37.jpg)<br>**Execute III** ![](assets/ring_L34.jpg) | 30 Spirit |
-| **Charge Regulation**<br>![](../build2/assets/ice_A38.jpg) | — | 30 Spirit |
-| **Freezing Mark**<br>![](../build2/assets/ice_A39.jpg) | 永恆印記 "Eternal Mark" (?) ![](../build2/assets/ice_C39.jpg)<br>蓄電印記 "Charged Mark" (?) ![](../build2/assets/ice_E39.jpg) | An alt can cast it, to save the main some button presses |
-| **Projected Mirage**<br>![](../build2/assets/ice_A40.jpg) | Ice Shot ![](../build2/assets/ice_C40.jpg)<br>Cooldown Recovery II ![](../build2/assets/ice_E40.jpg)<br>Fork ![](../build2/assets/ice_G40.jpg)<br>Elemental Armament II ![](../build2/assets/ice_I40.jpg)<br>**Execute III** ![](assets/ring_L34.jpg) | 60 Spirit. Called "Phantom Archer" in the older docs |
+| **Ice Shot**<br>![](assets/b2_ice_A32.jpg) | Elemental Armament II ![](assets/b2_ice_C32.jpg)<br>**Embitter** ![](assets/ring_E34.jpg)<br>Rapid Attacks II ![](assets/b2_ice_G32.jpg)<br>Chain III ![](assets/b2_ice_I32.jpg)<br>**Execute III** ![](assets/ring_L34.jpg) | — |
+| **Blazing Vortex**<br>![](assets/b2_ice_A33.jpg) | Cooldown Recovery II ![](assets/b2_ice_C33.jpg)<br>**Durability II** ![](assets/ring_E35.jpg)<br>**Overabundance II** ![](assets/ring_G35.jpg)<br>Concentrated Effect ![](assets/b2_ice_I33.jpg) | Weapon set II. The sheet shows the Durability II picture twice in this row |
+| **Barrage**<br>![](assets/b2_ice_A34.jpg) | Cooldown Recovery II ![](assets/b2_ice_C34.jpg)<br>Perpetual Charge ![](assets/b2_ice_E34.jpg)<br>Heightened Charges ![](assets/b2_ice_G34.jpg) | — |
+| **Snipe**<br>![](assets/b2_ice_A35.jpg) | Elemental Armament II ![](assets/b2_ice_C35.jpg)<br>Window of Opportunity II ![](assets/b2_ice_E35.jpg)<br>Concentrated Effect ![](assets/b2_ice_G35.jpg)<br>堅忍 II "Fortitude II" (?) ![](assets/b2_ice_I35.jpg)<br>**Execute III** ![](assets/ring_L34.jpg) | Execute III replaces Elemental Focus |
+| **Herald of Thunder**<br>![](assets/b2_ice_A36.jpg) | Elemental Armament II ![](assets/b2_ice_C36.jpg)<br>Magnified Area II ![](assets/b2_ice_E36.jpg)<br>**Execute III** ![](assets/ring_L34.jpg)<br>Precision II ![](assets/b2_ice_I36.jpg) | Short on Spirit: skip this Herald, and Precision too. The sheet shows the Execute III picture twice in this row |
+| **Herald of Ice**<br>![](assets/b2_ice_A37.jpg) | Magnified Area II ![](assets/b2_ice_C37.jpg)<br>Cold Attunement ![](assets/b2_ice_E37.jpg)<br>Elemental Armament II ![](assets/b2_ice_G37.jpg)<br>Deadly Herald ![](assets/b2_ice_I37.jpg)<br>**Execute III** ![](assets/ring_L34.jpg) | 30 Spirit |
+| **Charge Regulation**<br>![](assets/b2_ice_A38.jpg) | — | 30 Spirit |
+| **Freezing Mark**<br>![](assets/b2_ice_A39.jpg) | 永恆印記 "Eternal Mark" (?) ![](assets/b2_ice_C39.jpg)<br>蓄電印記 "Charged Mark" (?) ![](assets/b2_ice_E39.jpg) | An alt can cast it, to save the main some button presses |
+| **Projected Mirage**<br>![](assets/b2_ice_A40.jpg) | Ice Shot ![](assets/b2_ice_C40.jpg)<br>Cooldown Recovery II ![](assets/b2_ice_E40.jpg)<br>Fork ![](assets/b2_ice_G40.jpg)<br>Elemental Armament II ![](assets/b2_ice_I40.jpg)<br>**Execute III** ![](assets/ring_L34.jpg) | 60 Spirit. Called "Phantom Archer" in the older docs |
 
 What the new supports do, as printed on the gems:
 
@@ -113,7 +113,7 @@ What the new supports do, as printed on the gems:
 
 > ⚠️ Not part of the game. Input-automation tools can break the Path of Exile Terms of Use and risk a ban; the program ships as randomly-named unsigned executables — treat it as untrusted software.
 
-![](../assets/ice_A56.jpg)
-![](../assets/ice_A57.jpg)
-![](../assets/ice_A58.jpg)
-![](../assets/ice_A59.jpg)
+![](assets/b1_ice_A56.jpg)
+![](assets/b1_ice_A57.jpg)
+![](assets/b1_ice_A58.jpg)
+![](assets/b1_ice_A59.jpg)

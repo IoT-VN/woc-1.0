@@ -1,6 +1,6 @@
 # Support alt — Negative Lightning Resistance (official 1.0)
 
-Source: `1.0负电1.1.xlsx` · **Huntress → Ritualist** · Shared: [build2 shared template](../build2/00-shared-support-template.md) · Previous version: [build2/04](../build2/04-support-negative-lightning.md)
+Source: `1.0负电1.1.xlsx` · **Huntress → Ritualist** · Shared: [shared template](00-shared-support-template.md)
 
 ## Overview
 
@@ -14,17 +14,17 @@ Source: `1.0负电1.1.xlsx` · **Huntress → Ritualist** · Shared: [build2 sha
 | --- | --- | --- | --- | --- | --- |
 | Sceptre | **[Sacred Flame](https://poe2db.tw/us/Sacred_Flame)** — Shrine Sceptre ![](assets/negchg_B6.jpg) | 3% Life Regeneration for Allies; Allies' extra Fire gain as high as possible | Ally damage or ally Movement Speed (once the main has enough damage, the alt with the fastest base Movement Speed carries it) | 3 sockets, or extra Fire gain past its maximum | **Do not buy corrupted ones without sockets** |
 | Focus | **Beast Refuge** — Tasalian Focus ![](assets/negchg_B7.jpg) | Prefix: high Energy Shield | Iron Rune | More sockets | Upgrade step by step as budget allows |
-| Helmet | **[Alpha's Howl](https://poe2db.tw/us/Alphas_Howl)** ![](../build2/assets/negchg_B8.jpg) | Fixed choice | Iron Rune | More sockets | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/q90DvjeLhg) |
+| Helmet | **[Alpha's Howl](https://poe2db.tw/us/Alphas_Howl)** ![](assets/b2_negchg_B8.jpg) | Fixed choice | Iron Rune | More sockets | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/q90DvjeLhg) |
 | Body | **[Doryani's Prototype](https://poe2db.tw/us/Doryanis_Prototype)** — Scale Mail ![](assets/negchg_B9.jpg) | **Prefer extra base Armour over Life** | Iron Rune + *+2 Armour per 1 Spirit* | 3 sockets + extra base Armour | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/3qpDyORZc5) |
-| Gloves | Rare **War Wraps** ![](../build2/assets/negchg_B10.jpg) | Evasion/Energy Shield base | Iron Rune | More sockets | With several sockets, take the 60% increased effect of Socketed Items suffix |
-| Boots | Rare **Charmed Shoes** ![](../build2/assets/negchg_B11.jpg) | Evasion/Energy Shield base | Movement Speed + Iron Rune | More sockets | Same as gloves |
-| Belt (early) | **[Ingenuity](https://poe2db.tw/us/Ingenuity)** ![](../assets/chaos_B12.jpg) | To reach −200% Lightning Resistance; switch to a crafted belt once you have it | — | None | Wear it when you are short of −200% in party. [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/nr0y9O39T0) |
-| Belt 2 | Rare **Ornate Belt** ![](../build2/assets/negchg_B13.jpg) | Armour + Strength + Resistances | — | — | |
-| Amulet | Rare **Stellar Amulet** ![](../assets/negchg_B14.jpg) | The mods in the picture are optimal | Anoint **Warlord Leader** ![](../assets/banner_G14.jpg) | None | Catalyst: Defence / Attribute modifiers |
+| Gloves | Rare **War Wraps** ![](assets/b2_negchg_B10.jpg) | Evasion/Energy Shield base | Iron Rune | More sockets | With several sockets, take the 60% increased effect of Socketed Items suffix |
+| Boots | Rare **Charmed Shoes** ![](assets/b2_negchg_B11.jpg) | Evasion/Energy Shield base | Movement Speed + Iron Rune | More sockets | Same as gloves |
+| Belt (early) | **[Ingenuity](https://poe2db.tw/us/Ingenuity)** ![](assets/b1_chaos_B12.jpg) | To reach −200% Lightning Resistance; switch to a crafted belt once you have it | — | None | Wear it when you are short of −200% in party. [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/nr0y9O39T0) |
+| Belt 2 | Rare **Ornate Belt** ![](assets/b2_negchg_B13.jpg) | Armour + Strength + Resistances | — | — | |
+| Amulet | Rare **Stellar Amulet** ![](assets/b1_negchg_B14.jpg) | The mods in the picture are optimal | Anoint **Warlord Leader** ![](assets/b1_banner_G14.jpg) | None | Catalyst: Defence / Attribute modifiers |
 | Rings | **[Ventor's Gamble](https://poe2db.tw/us/Ventors_Gamble)** — Gold Ring ![](assets/negchg_B15.jpg) | **−40% Lightning Resistance is a hard requirement**; the rest is up to you | — | All three identical | A Lightning catalyst reaches −48% without corrupting; corrupting after that can go past it. [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/V5GXoKJlhp) |
-| Charm 1 | ![](../assets/banner_B17.jpg) | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/rPVX3YVgHQ) |
-| Charm 2 | **The Black Cat** ![](../assets/negchg_B17.jpg) | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/QLGwOwomtw) |
-| Charm 3 | ![](../assets/banner_B19.jpg) | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/d8LXQMK3UJ) |
+| Charm 1 | ![](assets/b1_banner_B17.jpg) | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/rPVX3YVgHQ) |
+| Charm 2 | **The Black Cat** ![](assets/b1_negchg_B17.jpg) | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/QLGwOwomtw) |
+| Charm 3 | ![](assets/b1_banner_B19.jpg) | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/d8LXQMK3UJ) |
 | Flask | Any | | | | A Mana Flask that refills or triggers by itself is enough |
 | Jewel | Sapphire | Presence area, Energy Shield | | | The author wears none: no free Jewel Socket |
 
@@ -45,12 +45,12 @@ Format: rolled value (min–max).
 
 | Skill | Supports |
 | --- | --- |
-| **Werewolf Pack** ![](../build2/assets/chaos_A30.jpg) | Loyalty ![](../build2/assets/chaos_C30.jpg) — *give the wolves one damage-taking support and one tanking support* |
-| **Time of Need** ![](../assets/banner_A33.jpg) | 縮短持續時間 II "Shortened Duration II" (?) ![](../assets/banner_C33.jpg) |
-| **Charge Regulation** ![](../assets/banner_A34.jpg) | Vitality I ![](../assets/banner_C34.jpg) |
-| **Ghost Dance** ![](../assets/banner_A35.jpg) | Cooldown Recovery II ![](../assets/banner_C35.jpg) |
-| **Barkskin** (?) ![](../assets/banner_A36.jpg) | Prolonged Duration II ![](../assets/banner_C36.jpg) |
-| **Blink** ![](../assets/banner_A37.jpg) | Cooldown Recovery II ![](../assets/banner_C35.jpg) · Rapid Casting II ![](../assets/banner_F37.jpg) · Mobility ![](../assets/banner_I37.jpg) |
+| **Werewolf Pack** ![](assets/b2_chaos_A30.jpg) | Loyalty ![](assets/b2_chaos_C30.jpg) — *give the wolves one damage-taking support and one tanking support* |
+| **Time of Need** ![](assets/b1_banner_A33.jpg) | 縮短持續時間 II "Shortened Duration II" (?) ![](assets/b1_banner_C33.jpg) |
+| **Charge Regulation** ![](assets/b1_banner_A34.jpg) | Vitality I ![](assets/b1_banner_C34.jpg) |
+| **Ghost Dance** ![](assets/b1_banner_A35.jpg) | Cooldown Recovery II ![](assets/b1_banner_C35.jpg) |
+| **Barkskin** (?) ![](assets/b1_banner_A36.jpg) | Prolonged Duration II ![](assets/b1_banner_C36.jpg) |
+| **Blink** ![](assets/b1_banner_A37.jpg) | Cooldown Recovery II ![](assets/b1_banner_C35.jpg) · Rapid Casting II ![](assets/b1_banner_F37.jpg) · Mobility ![](assets/b1_banner_I37.jpg) |
 
 If you have spare Spirit, add a Curse or something similar.
 

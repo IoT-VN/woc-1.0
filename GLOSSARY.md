@@ -37,12 +37,12 @@ Terms as used in the source sheets (Simplified Chinese text, Traditional Chinese
 | 荣耀 / 荣耀生成 | Glory / Glory generation | |
 | 痕迹 | Remnants | |
 | 紫炎 | purple flames (Chayula) | Black Monk ascendancy |
-| 双捷 / 闪电之捷 / 冰霜之捷 | both Heralds / **Herald of Thunder** / **Herald of Ice** | Confirmed in build 2 |
+| 双捷 / 闪电之捷 / 冰霜之捷 | both Heralds / **Herald of Thunder** / **Herald of Ice** | Confirmed |
 | 狂怒球 / 暴击球 / 耐力球 | Frenzy / Power / Endurance Charge | |
 | 狼头 / 绑定狼头 | wolf helm → **Alpha's Howl** | |
 | 华服 | **Grand Regalia** (Morior Invictus) | |
 | 猎手 | Hunter (belt) (?) | |
-| 鸡爪 | "Chicken claw" = **Sacred Flame** sceptre | Enemies in Presence get elemental res equal to their lowest (confirmed in build 2) |
+| 鸡爪 | "Chicken claw" = **Sacred Flame** sceptre | Enemies in Presence get elemental res equal to their lowest (confirmed) |
 | 魔血 / 魔遗 | Mageblood / Legacy (?) | Mageblood mods (poe2db "Mages_Legacy") |
 | 自动喝药 | auto-flask (third-party tool) | |
 
@@ -151,4 +151,33 @@ Terms as used in the source sheets (Simplified Chinese text, Traditional Chinese
 | 儀式詛咒 | "Ritualistic Curse" (?) |
 | 宝石爱好者 | "Gem enthusiast" (?) |
 
-More terms from the official versions: [build2/CHANGES.md](build2/CHANGES.md#glossary-additions--corrections).
+## Official-version additions / corrections
+
+| Chinese | English |
+|---|---|
+| 閃電之捷 / 冰霜之捷 | **Herald of Thunder / Herald of Ice** |
+| 致命先驅 | Deadly Herald |
+| 精準 | Precision |
+| 彈幕 | Barrage |
+| 分裂 / 連鎖 | Fork / Chain |
+| 永恆充能 | Perpetual Charge |
+| 冰凍印記 / 狙擊者印記 | Freezing Mark / Sniper's Mark |
+| 永恆印記 / 蓄電印記 | "Eternal Mark" (?) / "Charged Mark" (?) |
+| 霜咬 / 審慎 / 堅忍 / 能量球增強 | "Frostbite" (?) / "Deliberation" (?) / "Fortitude" (?) / Heightened Charges |
+| 希望之火 / 燃焰漩渦 | The Flame of Hope / Blazing Vortex |
+| 殺手本能 | Killer Instinct |
+| 巨量恢復 | Mass Rejuvenation |
+| 動脈增厚 | Thickened Arteries |
+| 狼人群 / 忠誠 | Werewolf Pack / Loyalty |
+| 時空鎖鏈 / 衰弱 / 脆弱 | Temporal Chains / Enfeeble / Vulnerability |
+| 增強詛咒 / 儀式詛咒 | Heightened Curse / "Ritualistic Curse" (?) |
+| 凋零光環 / 壓倒性的存在 | Withering Presence / Overwhelming Presence |
+| 黑暗雕像 | Dark Effigy |
+| 極地裝甲 | Arctic Armour |
+| 豐沛痕跡 / 痕跡迴響 / 她的宣告 / 充能滿盈 | "Abundant Remnants" (?) / "Remnant Echoes" (?) / "Her Declaration" (?) / "Charge Profusion" (?) |
+| (shield, name shown in English) | Rise of the Phoenix (Omen Crest Shield) |
+| 引導之掌：心 | Guiding Palm of the Heart |
+| 神聖烈焰 = 鸡爪 (nickname) | Sacred Flame |
+| 宝石爱好者 | "Gem enthusiast" (?) passive |
+| 猎首 | Headhunter |
+| 小号跟随脚本 | alt follow script (third-party bot) |

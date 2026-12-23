@@ -6,8 +6,8 @@ This sheet is a running log. Most of it is already translated elsewhere in this 
 
 | Sheet rows | Content | Where to read it |
 | --- | --- | --- |
-| 1–45 | Original low-budget build | [build2/01](../build2/01-main-ice-shot-spiral-snipe.md) — unchanged |
-| 46–50 | Update 1: new bow, 200% rarity, Pale Sovereign's Demand, how to give the alts Movement Speed | [build3/01](../build3/01-main-ice-shot-updated.md) — unchanged |
+| 1–45 | Original low-budget build | [02b base guide, "Original guide"](02b-main-ice-shot-base-guide.md) |
+| 46–50 | Update 1: new bow, 200% rarity, Pale Sovereign's Demand, how to give the alts Movement Speed | [02b base guide, "Update"](02b-main-ice-shot-base-guide.md) |
 | 51–56 | **Update 2: 450% rarity ring version, screenshots of 12.19** | [Below](#-update-2-sheet-rows-5156) |
 
 **Upgrade path:** low-budget version → Headhunter → [450% rarity ring version](01-main-ice-shot-450-rarity-ring.md).

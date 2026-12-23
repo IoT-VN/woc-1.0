@@ -1,6 +1,6 @@
 # Support alt — "Black Monk" / Charges (official 1.0)
 
-Source: `1.0黑僧1.1.xlsx` · **Monk → Acolyte of Chayula** · Shared: [build2 shared template](../build2/00-shared-support-template.md) · Previous version: [build2/06](../build2/06-support-black-monk-charges.md)
+Source: `1.0黑僧1.1.xlsx` · **Monk → Acolyte of Chayula** · Shared: [shared template](00-shared-support-template.md)
 
 ## Overview
 
@@ -14,16 +14,16 @@ Source: `1.0黑僧1.1.xlsx` · **Monk → Acolyte of Chayula** · Shared: [build
 | --- | --- | --- | --- | --- | --- |
 | Sceptre | **Victory Cry** — Shrine Sceptre ![](assets/monk_B6.jpg) | Choose the base by what the other alts already carry: Lightning Resistance, Cold Resistance, Critical Hit or Energy Shield | Ally damage | 3 sockets or ally damage | **Increased effect of Socketed Items is required.** At league start, Vaal your own 2-socket sceptre |
 | Focus | **Victory Song** — Tasalian Focus ![](assets/monk_B7.jpg) | Energy Shield + Resistances | — | More sockets | |
-| Helmet | **[Alpha's Howl](https://poe2db.tw/us/Alphas_Howl)** ![](assets/monk_B8.jpg) | Fixed choice | **Rune of Reach** (15% increased effect of Remnants) ![](../assets/monk_G8.jpg) | More sockets | |
+| Helmet | **[Alpha's Howl](https://poe2db.tw/us/Alphas_Howl)** ![](assets/monk_B8.jpg) | Fixed choice | **Rune of Reach** (15% increased effect of Remnants) ![](assets/b1_monk_G8.jpg) | More sockets | |
 | Body | **[Redflare Conduit](https://poe2db.tw/us/Redflare_Conduit)** — Anchorite Garb ![](assets/monk_B9.jpg) | **Must gain a Power Charge every second**; ideally also high % Evasion and Energy Shield. Nothing else matters | — | "The one shown is best; at minimum it must gain a Power Charge every second" | **Main source of Charges.** Check that the copy you buy has the per-second line: poe2db lists *20% chance to gain a Power Charge on Hit* instead. [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/d80eGaWZsJ) |
 | Gloves | **Morbid Nails** — War Wraps ![](assets/monk_B10.jpg) | Evasion/Energy Shield base | Iron Rune | More sockets | |
 | Boots | **Brood Tread** — Quickslip Shoes ![](assets/monk_B11.jpg) | Evasion/Energy Shield base | Movement Speed + Iron Rune | More sockets | With several sockets, also take the 60% increased effect of Socketed Items suffix |
 | Belt | **Rune Locket** — Wide Belt ![](assets/monk_B12.jpg) | Armour + Strength + Resistances + Life | — | — | |
-| Amulet | **[Serpent's Egg](https://poe2db.tw/us/Serpents_Egg)** — Gold Amulet ![](assets/monk_B13.jpg) | The mods in the picture are optimal | Anoint **Warlord Leader** ![](../assets/banner_G14.jpg) | None | If too expensive, skip it and give up the 40 damage. Catalyst: Resistance / Attribute modifiers. The author's own amulet allocates **Honed Blade**. [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/LgPXVVe5tn) |
+| Amulet | **[Serpent's Egg](https://poe2db.tw/us/Serpents_Egg)** — Gold Amulet ![](assets/monk_B13.jpg) | The mods in the picture are optimal | Anoint **Warlord Leader** ![](assets/b1_banner_G14.jpg) | None | If too expensive, skip it and give up the 40 damage. Catalyst: Resistance / Attribute modifiers. The author's own amulet allocates **Honed Blade**. [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/LgPXVVe5tn) |
 | Rings | **Spirit Whorl** — Ruby Ring ![](assets/monk_B14.jpg) | Evasion + three Resistances + increased effect of Remnants | — | — | |
-| Charm 1 | ![](../assets/banner_B17.jpg) | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/rPVX3YVgHQ) |
-| Charm 2 | ![](../assets/banner_B18.jpg) | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/6z2mPYLqUG) |
-| Charm 3 | ![](../assets/banner_B19.jpg) | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/d8LXQMK3UJ) |
+| Charm 1 | ![](assets/b1_banner_B17.jpg) | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/rPVX3YVgHQ) |
+| Charm 2 | ![](assets/b1_banner_B18.jpg) | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/6z2mPYLqUG) |
+| Charm 3 | ![](assets/b1_banner_B19.jpg) | | | | [Trade](https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/d8LXQMK3UJ) |
 | Flask | Any | | | | A Mana Flask that refills or triggers by itself is enough |
 | Jewel 1 | Sapphire | Presence area, Energy Shield | | | The author wears the Ranger one instead |
 | Jewel 2 | **[Split Personality](https://poe2db.tw/us/Split_Personality)** — Ruby ![](assets/monk_B20.jpg) | Allocate from the Ranger's starting point | | | Adds Movement Speed |
@@ -56,13 +56,13 @@ Skip Movement Speed early and fill everything else first. Red notes on the scree
 
 | Skill | Supports |
 | --- | --- |
-| **Into the Breach** — Ascendancy Remnant skill ![](../build2/assets/monk_A27.jpg) | 和諧痕跡 II "Harmonious Remnants II" (?) ![](../build2/assets/monk_C27.jpg) · 豐沛痕跡 II "Abundant Remnants II" (?) ![](../build2/assets/monk_F27.jpg) · 痕跡迴響 "Remnant Echoes" (?) ![](../build2/assets/monk_I27.jpg) · 無私痕跡 "Selfless Remnants" (?) ![](../build2/assets/monk_L27.jpg) · 她的宣告 "Her Declaration" (?) ![](../build2/assets/monk_O27.jpg) |
-| **Werewolf Pack** ![](../build2/assets/monk_A28.jpg) | Loyalty ![](../build2/assets/monk_C28.jpg) |
-| **Ghost Dance** ![](../build2/assets/monk_A29.jpg) | Cooldown Recovery II ![](../build2/assets/monk_C29.jpg) |
-| **Arctic Armour** ![](../build2/assets/monk_A30.jpg) | — |
-| **Time of Need** ![](../build2/assets/monk_A31.jpg) | Cooldown Recovery II |
-| **Sniper's Mark** ![](../build2/assets/monk_A32.jpg) | 充能滿盈 II "Charge Profusion II" (?) ![](../build2/assets/monk_C32.jpg) · Charged Mark (?) ![](../build2/assets/monk_F32.jpg) · Eternal Mark (?) ![](../build2/assets/monk_I32.jpg) · Cooldown Recovery II — *helps gain Charges and adds some Critical Damage. Likewise, an alt can apply the main's Mark* |
-| **Blink** ![](../build2/assets/monk_A33.jpg) | Cooldown Recovery II — *VE support lets you cast Blink without Spirit* |
+| **Into the Breach** — Ascendancy Remnant skill ![](assets/b2_monk_A27.jpg) | 和諧痕跡 II "Harmonious Remnants II" (?) ![](assets/b2_monk_C27.jpg) · 豐沛痕跡 II "Abundant Remnants II" (?) ![](assets/b2_monk_F27.jpg) · 痕跡迴響 "Remnant Echoes" (?) ![](assets/b2_monk_I27.jpg) · 無私痕跡 "Selfless Remnants" (?) ![](assets/b2_monk_L27.jpg) · 她的宣告 "Her Declaration" (?) ![](assets/b2_monk_O27.jpg) |
+| **Werewolf Pack** ![](assets/b2_monk_A28.jpg) | Loyalty ![](assets/b2_monk_C28.jpg) |
+| **Ghost Dance** ![](assets/b2_monk_A29.jpg) | Cooldown Recovery II ![](assets/b2_monk_C29.jpg) |
+| **Arctic Armour** ![](assets/b2_monk_A30.jpg) | — |
+| **Time of Need** ![](assets/b2_monk_A31.jpg) | Cooldown Recovery II |
+| **Sniper's Mark** ![](assets/b2_monk_A32.jpg) | 充能滿盈 II "Charge Profusion II" (?) ![](assets/b2_monk_C32.jpg) · Charged Mark (?) ![](assets/b2_monk_F32.jpg) · Eternal Mark (?) ![](assets/b2_monk_I32.jpg) · Cooldown Recovery II — *helps gain Charges and adds some Critical Damage. Likewise, an alt can apply the main's Mark* |
+| **Blink** ![](assets/b2_monk_A33.jpg) | Cooldown Recovery II — *VE support lets you cast Blink without Spirit* |
 
 ## Current status
 
