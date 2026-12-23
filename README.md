@@ -18,6 +18,8 @@ debuffs are stacked onto the main character.
 > **Update:** [`build3/`](build3/README.md) — later revision of the Ice Shot main (new bow/helmet/amulet, Greater Assault Affinity jewel, 200% rarity, 3.1M party DPS, alt movement-speed tips).
 >
 > **Solo builds:** [`build4/`](build4/README.md) — two Ritualist guides from Word docs: budget Oil Grenade ignite crossbow, and an expensive 1000-Int Infernal Step / Eviscerate.
+>
+> **Latest party revision:** [`build5/`](build5/README.md) — "small graduation" versions of the Ice Shot main (low-budget and 450% rarity ring variants) and four support alts.
 
 
 | File | Role | Class / Ascendancy (from screenshots) | What it gives the party |

@@ -101,7 +101,7 @@ Terms as used in the source sheets (Simplified Chinese text, Traditional Chinese
 | 木质外膚 | "Barkskin" (?) |
 | 熔岩屏障 | Magma Barrier |
 | 渎神 / 脆弱诅咒 / 诅咒强度 | Blasphemy / Vulnerability / Curse Effect |
-| 遁入裂痕 | "Into the Breach" (?) |
+| 遁入裂痕 | Into the Breach |
 | 清晰 / 活力 | Clarity / Vitality |
 | 冷靜 / 滿腔熱血 / 不屈之心 | "Composure" (?) / "Zeal" (?) / "Determination" (?) |
 | 折射 / 增幅光環 | Refraction / "Magnified Area" (?) |
@@ -131,5 +131,24 @@ Terms as used in the source sheets (Simplified Chinese text, Traditional Chinese
 | 永恒狂怒 | "Endless Fury" (?) |
 | 狂热者誓言 | Zealot's Oath |
 | 巨人之血 | Blood of the Giant (?) |
+
+## build5 additions
+
+| Chinese | English |
+|---|---|
+| 力量巔峰 / 力量抽取 | Pinnacle of Power / Power Siphon |
+| 永恆充能 / 能量球增強 | Perpetual Charge / Heightened Charges |
+| 激怒 / 處刑 III | Embitter / Execute III |
+| 耐久 II / 過剩 II | Durability II / Overabundance II |
+| 絕滅恨惡 / 狼人群 | Malice / Werewolf Pack |
+| 幻影投射 / 凋零光環 / 極地裝甲 | Projected Mirage / Withering Presence / Arctic Armour |
+| 荒野領主 / 苦痛靈曲 | Lord of the Wilds / Pain Attunement (passives) |
+| 嗥猿 / 砥礪之刃 | The Howling Primate / Honed Blade (passives) |
+| 動脈增厚 / 力量滿溢 | Thickened Arteries / Overflowing Power (passives) |
+| 盟群領袖 | Packleader (Alpha's Howl) |
+| 三相 / 阿茲里的共融 | "Trinity" (?) / "Atziri's Communion" (?) |
+| 她的宣告 | "Her Declaration" (?) |
+| 儀式詛咒 | "Ritualistic Curse" (?) |
+| 宝石爱好者 | "Gem enthusiast" (?) |
 
 More terms from the official versions: [build2/CHANGES.md](build2/CHANGES.md#glossary-additions--corrections).
