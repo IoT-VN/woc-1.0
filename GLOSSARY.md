@@ -150,6 +150,13 @@ Terms as used in the source sheets (Simplified Chinese text, Traditional Chinese
 | 她的宣告 | "Her Declaration" (?) |
 | 儀式詛咒 | "Ritualistic Curse" (?) |
 | 宝石爱好者 | "Gem enthusiast" (?) |
+| 电球 / 元素异常状态时施放 (COA) / 暴击时施放 (COC) / 彗星 | Spark / Cast on Elemental Ailment / Cast on Critical / Comet |
+| 力量抽取 / 力量巅峰 | Power Siphon / Pinnacle of Power |
+| 虹吸元素 / 秘能爆发 / 无尽能量 / 效率 | Siphon Elements / Spell Cascade / Boundless Energy / Efficiency |
+| 乌特雷的徽兆 / 冷静 | Uhtred's Omen / Cool Headed |
+| 低阶敏捷亲和 / 中阶血术亲和 / 高阶奥术亲和 | Lesser Agility / Moderate Sanguimancy / Greater Arcana Affinity |
+| 腐化视界 / 魔符骑士 | Corrupted Vision / Rune Knight |
+| 戒指人 | "ring character": a rarity-ring build (Andvarius, Headhunter) |
 
 ## Official-version additions / corrections
 

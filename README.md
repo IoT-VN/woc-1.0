@@ -19,6 +19,7 @@ Start with the [`build5/` index](build5/README.md).
 | [05 — Transfusion Titan](build5/05-support-transfusion-titan.md) | Support | Warrior / Titan | Very high Life Regeneration, Rage |
 | [06 — "Black Monk" / Charges](build5/06-support-black-monk-charges.md) | Support | Monk / Acolyte of Chayula | Charges for the whole party, Remnant "gain" damage |
 | [07 — Chaos damage](build5/07-support-chaos-damage.md) | Support | Huntress / Ritualist | Ally "gain as extra Chaos", crit chance / crit damage / attack speed |
+| [08 — Main, Spark CoC ring version](build5/08-main-spark-coc-ring.md) | **Main DPS** (caster alternative) | not stated | Spark + Cast on Crit / Cast on Ailment Comet damage |
 
 Supporting files:
 

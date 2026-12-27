@@ -12,6 +12,7 @@ English translation of six Chinese spreadsheets (folder `小毕业bd`, "small gr
 | [05 — Transfusion Titan](05-support-transfusion-titan.md) | `1.0输血1.1.xlsx` | Support | Warrior → Titan |
 | [06 — "Black Monk" / Charges](06-support-black-monk-charges.md) | `1.0黑僧1.1.xlsx` | Support | Monk → Acolyte of Chayula |
 | [07 — Chaos damage](07-support-chaos-damage.md) | `1.0混沌增伤正式版.xlsx` | Support | Huntress → Ritualist |
+| [08 — Main, Spark CoC ring version](08-main-spark-coc-ring.md) | `1.0电球coc戒指人1.1.xlsx` | Main DPS, caster alternative | not stated in the sheet |
 
 - Gear, gems and passives shared by all support alts: [00 — shared template](00-shared-support-template.md).
 - The chaos-damage alt has no sheet in the "small graduation" batch, so 07 is its earlier official 1.0 version.
@@ -23,6 +24,7 @@ English translation of six Chinese spreadsheets (folder `小毕业bd`, "small gr
 - **Transfusion Titan:** the sceptre must be a Cold or Lightning Purity base, because the negative-lightning alt's Sacred Flame already covers Fire. The amulet is Xoph's Blood.
 - **Black Monk:** rings with increased effect of Remnants. The main needs Power Charges, so Charge generation comes first.
 - Each doc has the author's current character status.
+- **New main option (08):** Spark with Cast on Critical / Cast on Elemental Ailment → Comet, Adonia's Ego, Andvarius + Headhunter, 418% rarity. It also changes two alts: the Black Monk uses a doubled-Magnitude shield with Magma Barrier, and the Banner alt swaps its mace for a focus.
 
 ## Conventions
 
@@ -36,13 +38,22 @@ These could not be matched to an official English name:
 
 | Chinese | Best guess |
 | --- | --- |
-| 三相 | "Trinity" |
-| 阿茲里的共融 | "Atziri's Communion" |
 | 永恆印記 | "Eternal Mark" |
 | 縮短持續時間 II | "Shortened Duration II" |
 | 木質外膚 | "Barkskin" |
 | 宝石爱好者 | "Gem enthusiast" |
-| 和諧痕跡 II | "Harmonious Remnants II" |
 | 充能滿盈 II | "Charge Profusion II" |
+| 奋进 | (Spark support in 08) |
+
+These have since been **confirmed on poe2db**, while adding 08:
+
+| Chinese | Official name |
+| --- | --- |
+| 三相 | [Trinity](https://poe2db.tw/us/Trinity) |
+| 阿茲里的共融 | [Atziri's Communion](https://poe2db.tw/us/Atziris_Communion) |
+| 和諧痕跡 II | [Harmonic Remnants II](https://poe2db.tw/us/Harmonic_Remnants_II) |
+| 豐沛痕跡 II | [Abundant Remnants II](https://poe2db.tw/us/Abundant_Remnants_II) |
+| 痕跡強度 | [Remnant Potency](https://poe2db.tw/us/Remnant_Potency) |
+| 冷靜 | [Cool Headed](https://poe2db.tw/us/Cool_Headed) (not "Composure") |
 
 Other `(?)` marks are explained where they appear.
