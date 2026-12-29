@@ -18,6 +18,8 @@ debuffs are stacked onto the main character.
 > **Update:** [`build3/`](build3/README.md) — later revision of the Ice Shot main (new bow/helmet/amulet, Greater Assault Affinity jewel, 200% rarity, 3.1M party DPS, alt movement-speed tips).
 >
 > **Solo builds:** [`build4/`](build4/README.md) — two Ritualist guides from Word docs: budget Oil Grenade ignite crossbow, and an expensive 1000-Int Infernal Step / Eviscerate.
+>
+> **Atziri's Temple:** [`temple/`](temple/README.md) — GIGA 53-room single-chain layout, a step-by-step construction manual with Sulozor planner links.
 
 
 | File | Role | Class / Ascendancy (from screenshots) | What it gives the party |
