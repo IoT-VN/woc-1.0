@@ -1,5 +1,7 @@
 # Atziri's Temple — GIGA 53-room single-chain build manual
 
+**English** · [Tiếng Việt](README.vi.md)
+
 English translation of `PoE2-GIGA-53.pdf`, titled "GIGA 神庙 · 53 格单链施工手册" ("GIGA Temple · 53-room single-chain construction manual"). It is a 17-page Chinese guide for building a **53-room, single-chain [Atziri's Temple](https://poe2db.tw/us/Atziris_Temple)** layout in Path of Exile 2 1.0.
 
 - **Planner:** [Sulozor's temple planner](https://sulozor.github.io/#/atziri-temple?t=AjlhOmE6YTphOjIAEioSKhIqYWgAKWlweQASOjEiEjEAmAAqYQBIInGAAAASOgAAMWl6cGkpYAAAAAAAADESOQAAAAAIQXAAYAAAAAAIAGkyOv75AwYMGAAAAIAA). Every board below links to its planner state.
